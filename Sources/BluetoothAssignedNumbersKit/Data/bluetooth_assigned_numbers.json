@@ -7406,7 +7406,7 @@
     "0D25": "System Elite Holdings Group Limited",
     "0D26": "Burkert Werke GmbH & Co. KG",
     "0D27": "velocitux",
-    "0D28": "FUJITSU COMPONENT LIMITED",
+    "0D28": "Meiko Electronic Components Co., Ltd.",
     "0D29": "MIYAKAWA ELECTRIC WORKS LTD.",
     "0D2A": "PhysioLogic Devices, Inc.",
     "0D2B": "Sensoryx AG",
@@ -8359,12 +8359,14 @@
     "1154": "Shenzhen Jusi Artificial Intelligence Technology Co., Ltd",
     "1155": "Atlas Technologies Limited",
     "1156": "Dongguan Edifier Esports Technology Co., Ltd.",
-    "1157": "Springs Window Fashions, LLC"
+    "1157": "Springs Window Fashions, LLC",
+    "1158": "Rosenberger Hochfrequenztechnik GmbH & Co. KG",
+    "1159": "Unmatched"
   },
   "counts": {
     "appearances": 342,
     "characteristics": 512,
-    "companyIdentifiers": 4086,
+    "companyIdentifiers": 4088,
     "descriptors": 24,
     "services": 76
   },
@@ -8490,7 +8492,7 @@
       "uuid": "2917"
     }
   },
-  "generatedAt": "2026-11-30",
+  "generatedAt": "2026-12-07",
   "schemaVersion": 1,
   "services": {
     "1800": {
@@ -8875,7 +8877,7 @@
     }
   },
   "source": {
-    "commit": "9b0c9e1230e1046f41e166fa2143116ad59079c6",
+    "commit": "cf0b3467fe0c979d70cf1b0119b591327256d135",
     "repository": "https://bitbucket.org/bluetooth-SIG/public.git"
   }
 }
