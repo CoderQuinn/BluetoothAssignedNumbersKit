@@ -6991,7 +6991,6 @@
     "0B68": "Quha oy",
     "0B69": "Addaday",
     "0B6A": "Dymo",
-    "0B6B": "Samsara Networks, Inc",
     "0B6C": "Sensitech, Inc.",
     "0B6D": "SOLUM CO., LTD",
     "0B6E": "React Mobile",
@@ -7461,7 +7460,6 @@
     "0D5F": "SiChuan Homme Intelligent Technology co.,Ltd.",
     "0D60": "Smart Products Connection, S.A.",
     "0D61": "F.I.P. FORMATURA INIEZIONE POLIMERI - S.P.A.",
-    "0D62": "MEBSTER s.r.o.",
     "0D63": "SKF France",
     "0D64": "Southco",
     "0D65": "Molnlycke Health Care AB",
@@ -7583,7 +7581,6 @@
     "0DDE": "SHENZHEN DNS INDUSTRIES CO., LTD.",
     "0DDF": "Shenzhen Lunci Technology Co., Ltd",
     "0DE0": "KNOG PTY. LTD.",
-    "0DE1": "Outshiny India Private Limited",
     "0DE2": "TAMADIC Co., Ltd.",
     "0DE3": "Shenzhen MODSEMI Co., Ltd",
     "0DE4": "EMBEINT INC",
@@ -7712,7 +7709,6 @@
     "0E61": "Queclink Wireless Solutions Co., Ltd.",
     "0E62": "GOKI PTY LTD",
     "0E63": "LAST LOCK INC.",
-    "0E64": "HuiTong intelligence Company Limited",
     "0E65": "Daikin Industries, LTD",
     "0E66": "Shenzhen Baseus Technology Co., Ltd.",
     "0E67": "NEXT DEVICES LTDA",
@@ -7850,7 +7846,6 @@
     "0EF5": "LS ELECTRIC Co., Ltd.",
     "0EF6": "Shenzhen Cyber Innovation Technology Co., Ltd.",
     "0EF7": "Trackonomy Systems, Inc.",
-    "0EF8": "IoT Solutions Malta Limited",
     "0EF9": "Aseptico, Inc.",
     "0EFA": "Sensear Pty Ltd",
     "0EFB": "BLUEPROVIDERZ LLC",
@@ -7867,7 +7862,6 @@
     "0F06": "SHENZHEN POWEROAK NEWENER CO., LTD",
     "0F07": "Tech OVN Private Limited",
     "0F08": "Lezyne USA Inc.",
-    "0F09": "ANC CHINA LIMITED",
     "0F0A": "LION GROUP, INC.",
     "0F0B": "Brightway Innovation Intelligent Technology (Suzhou) Co., Ltd.",
     "0F0C": "Hitachi Industrial Equipment Systems Co.,Ltd.",
@@ -7924,7 +7918,6 @@
     "0F3F": "Landig + Lava GmbH & Co. KG",
     "0F40": "Health Data Insight C.I.C.",
     "0F41": "BONX INC.",
-    "0F42": "LINKEDCHIP TECHNOLOGY INC",
     "0F43": "12mm Health Technology (Hainan) Co., Ltd.",
     "0F44": "MAVERICK ENERGY SOLUTIONS INTERNATIONAL,INC",
     "0F45": "Tactica Defense LLC",
@@ -8180,7 +8173,6 @@
     "10A1": "flexlog GmbH",
     "10A2": "Audio Research Corporation",
     "10A3": "BQT Solutions (NZ) Limited",
-    "10A4": "RAPIDISE TECHNOLOGY PRIVATE LIMITED",
     "10A5": "Cebreo Medical A/S",
     "10A6": "Lightnovo ApS",
     "10A7": "Pedigree Technologies, LLC",
@@ -8211,7 +8203,6 @@
     "10C0": "Minda Corporation Ltd",
     "10C1": "Shenzhen ECO-NEWLEAF CO., LTD",
     "10C2": "SainStore Technology Co., Ltd.",
-    "10C3": "TECH FASS s.r.o.",
     "10C4": "OPICA GmbH",
     "10C5": "Cardinal Scale Mfg",
     "10C6": "Piscisea Tech Inc",
@@ -8361,12 +8352,16 @@
     "1156": "Dongguan Edifier Esports Technology Co., Ltd.",
     "1157": "Springs Window Fashions, LLC",
     "1158": "Rosenberger Hochfrequenztechnik GmbH & Co. KG",
-    "1159": "Unmatched"
+    "1159": "Unmatched",
+    "115A": "Shanghai Landing Site Information Technology Co., Ltd.",
+    "115B": "Mijo Connected, Inc.",
+    "115C": "Onera B.V.",
+    "115D": "livetec Engineering office GmbH"
   },
   "counts": {
     "appearances": 342,
     "characteristics": 512,
-    "companyIdentifiers": 4088,
+    "companyIdentifiers": 4083,
     "descriptors": 24,
     "services": 76
   },
@@ -8492,7 +8487,7 @@
       "uuid": "2917"
     }
   },
-  "generatedAt": "2026-12-07",
+  "generatedAt": "2026-12-14",
   "schemaVersion": 1,
   "services": {
     "1800": {
@@ -8877,7 +8872,7 @@
     }
   },
   "source": {
-    "commit": "cf0b3467fe0c979d70cf1b0119b591327256d135",
+    "commit": "3733ad80c8710190e58c9acb64fe4188557d328e",
     "repository": "https://bitbucket.org/bluetooth-SIG/public.git"
   }
 }
