@@ -8356,12 +8356,15 @@
     "115A": "Shanghai Landing Site Information Technology Co., Ltd.",
     "115B": "Mijo Connected, Inc.",
     "115C": "Onera B.V.",
-    "115D": "livetec Engineering office GmbH"
+    "115D": "livetec Engineering office GmbH",
+    "115E": "Nirva Labs, Inc.",
+    "115F": "ATCOR MEDICAL PTY LTD",
+    "1160": "ĀMUA INNOVATION LIMITED"
   },
   "counts": {
     "appearances": 342,
     "characteristics": 512,
-    "companyIdentifiers": 4083,
+    "companyIdentifiers": 4086,
     "descriptors": 24,
     "services": 76
   },
@@ -8487,7 +8490,7 @@
       "uuid": "2917"
     }
   },
-  "generatedAt": "2026-12-14",
+  "generatedAt": "2026-12-21",
   "schemaVersion": 1,
   "services": {
     "1800": {
@@ -8872,7 +8875,7 @@
     }
   },
   "source": {
-    "commit": "3733ad80c8710190e58c9acb64fe4188557d328e",
+    "commit": "5f77b4b24eb9b33e9d63f4be54d43f153cc87f30",
     "repository": "https://bitbucket.org/bluetooth-SIG/public.git"
   }
 }
